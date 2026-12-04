@@ -45,3 +45,7 @@ O proprietário **aprovou** a direção visual e funcional descrita em `docs/12_
 
 ## Marquinhos — integração solicitada (03/11/2026)
 O proprietário nomeou o novo piloto **Marquinhos** e pediu usar o conjunto preparado na capa e como jogável. A base aprovada está em assets/previews/v4/truck-driver/master-approved.png; derivados e caminhão têm aceitação para integração pelo pedido atual, registrada nos metadados de runtime. Não inventar sobrenome/número. Boné vermelho Mercedes, óculos escuros, polo vermelha FTW nova, anatomia conforme base. Veículo: IVECO vermelho4×2, cavalo mecânico simples **sem carreta**, Diabo Verde no para-brisa, FTW na porta; ano/modelo exatos não confirmados. Manter três pilotos selecionáveis mais os quatro rivais existentes, sete participantes. Escala uniforme própria do caminhão e colisão maior. Publicação anteriormente autorizada publicamente na branch V4 e apenas `/teste-v4/`; preservar demais versões. Ler plano e QA da integração, não reabrir escolhas resolvidas.
+
+## Sugestões opcionais de aprendizado
+
+Se a tarefa se beneficiar de uma ferramenta ou método adicional, consulte o [catálogo opcional do projeto](docs/FERRAMENTAS_OPCIONAIS.md).

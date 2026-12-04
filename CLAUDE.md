@@ -23,3 +23,7 @@ Estado, limitações e hipóteses: docs/10_VERSAO_CLAUDE_V02.md.
 
 ## V4 — aprovação posterior ao estado V2/V3
 O storyboard `docs/12_V4_STORYBOARD_E_DIRECAO_VISUAL.md` foi aprovado pelo proprietário. Para qualquer trabalho V4 ler obrigatoriamente `docs/13_PROMPT_MESTRE_CODEX_V4.md`; usar branch dedicada, preservar o jogo V3 em `/teste-v3/` e a raiz. Esta aprovação diz respeito à direção de produto, não a qualquer arte derivada ainda não validada.
+
+## Sugestões opcionais de aprendizado
+
+Se a tarefa se beneficiar de uma ferramenta ou método adicional, consulte o [catálogo opcional do projeto](docs/FERRAMENTAS_OPCIONAIS.md).
